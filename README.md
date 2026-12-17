@@ -33,7 +33,7 @@ Add this to your package's `pubspec.yaml` file:
 
 ```yaml
 dependencies:
-  device_info_app: ^1.1.2
+  device_info_app: ^1.1.3
 ```
 
 Then run:

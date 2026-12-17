@@ -1,3 +1,9 @@
+## 1.1.3
+
+### ✨ New features
+
+- iOS: added Swift Package Manager support (`ios/device_info_app/Package.swift`). CocoaPods remains supported via the updated podspec.
+
 ## 1.1.2
 
 ### ✨ New features
